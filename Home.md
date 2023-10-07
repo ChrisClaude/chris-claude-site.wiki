@@ -1,0 +1,11 @@
+Welcome to the chris-claude-site wiki!
+
+# Roadmap
+The following are the features we would like to add to the site
+
+- Themes: Currently the site is displayed with mostly a dark theme. We would like to have a light theme on the website especially for readers that read our articles. We could have the website to read the machine theme to determine which theme to show by default. 
+
+   e.g: The following is an example from vercel.com
+
+   <img width="388" alt="image" src="https://github.com/ChrisClaude/chris-claude-site/assets/40432185/fbfee096-55e5-4d2b-be97-b0754d01346f">
+
