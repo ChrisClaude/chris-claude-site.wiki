@@ -14,6 +14,6 @@ The following are the features we would like to add to the site
 
 - [This article page](https://overreacted.io/a-complete-guide-to-useeffect/) can be used as an inspiration for our own article page
 
-- Implement [Loader](https://mhnpd.github.io/react-loader-spinner/docs/components/mutating-dots)
+- Implement [Mutating Dots Loader](https://mhnpd.github.io/react-loader-spinner/docs/components/mutating-dots)
 
 
