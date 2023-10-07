@@ -12,4 +12,6 @@ The following are the features we would like to add to the site
 - Pages design: For pages other than the home page, replicate the following design from astro.build/showcase
    <img width="500" height="auto" alt="image" src="https://github.com/ChrisClaude/chris-claude-site/assets/40432185/d0dbf022-292e-440b-915a-a7296df6e461">
 
+- [This article page](https://overreacted.io/a-complete-guide-to-useeffect/) can be used as an inspiration for our own article page
+
 
