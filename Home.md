@@ -9,3 +9,7 @@ The following are the features we would like to add to the site
 
    <img width="388" alt="image" src="https://github.com/ChrisClaude/chris-claude-site/assets/40432185/fbfee096-55e5-4d2b-be97-b0754d01346f">
 
+- Pages design: For pages other than the home page, replicate the following design from astro.build/showcase
+   <img width="500" height="auto" alt="image" src="https://github.com/ChrisClaude/chris-claude-site/assets/40432185/d0dbf022-292e-440b-915a-a7296df6e461">
+
+
