@@ -18,4 +18,11 @@ The following are the features we would like to add to the site
 
 - Implement [Mutating Dots Loader](https://mhnpd.github.io/react-loader-spinner/docs/components/mutating-dots)
 
+## Improvement
+
+- Correct FavIcon size 
+
+   <img width="137" alt="image" src="https://github.com/ChrisClaude/chris-claude-site/assets/40432185/993077a8-8f15-493c-ba7b-1523125f98de">
+
+
 
