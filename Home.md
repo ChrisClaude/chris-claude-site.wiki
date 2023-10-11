@@ -24,5 +24,10 @@ The following are the features we would like to add to the site
 
    <img width="137" alt="image" src="https://github.com/ChrisClaude/chris-claude-site/assets/40432185/993077a8-8f15-493c-ba7b-1523125f98de">
 
+- Blog page still shows pagination even when the return list is empty 
+
+   <img width="400" alt="image" src="https://github.com/ChrisClaude/chris-claude-site/assets/40432185/bb52d794-5092-4fb6-97b2-5dae4c18742f">
+
+
 
 
